@@ -1,3 +1,3 @@
 <p align="center">
-  I write crappy code.
+  Full-stack web developer (PHP, Python, Svelte & Vue).
 </p>
